@@ -7,7 +7,7 @@ permalink: /en/delete-account.html
 This page is publicly available so that you can request deletion without installing
 the app.
 
-**Last updated:** 1 September 2026. To request deletion, email
+**Last updated:** 10 November 2026. To request deletion, email
 **crossbitapp@gmail.com** from the address associated with your account with the
 subject **“Delete CrossBit account”**. You can also start deletion in the app under
 Settings → Account → Delete cloud account.
@@ -19,6 +19,12 @@ workouts, meals, metrics, chat history, plans, records, templates, preferences a
 settings, together with the native local backup when present. Uninstalling CrossBit
 removes the app's local storage, but exported files or backups saved in the device's
 documents folder may remain and must be deleted separately.
+
+If you use CrossBit Watch, the watch may retain a copy of the last summary received.
+Deleting phone data does not guarantee that this copy is removed: also clear CrossBit
+data in the watch settings or uninstall the watch app. Health Connect keeps its data
+separately; manage deletion and permissions in Health Connect. Other apps or devices
+that created the data may retain their own copies.
 
 ## 2. Cloud account data
 

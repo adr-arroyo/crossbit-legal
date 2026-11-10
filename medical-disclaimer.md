@@ -4,7 +4,7 @@ permalink: /medical-disclaimer.html
 
 # Aviso médico y descargo de responsabilidad — CrossBit
 
-**Última actualización:** 1 de septiembre de 2026
+**Última actualización:** 10 de noviembre de 2026
 
 CrossBit es una herramienta de seguimiento de actividad física, nutrición y bienestar.
 Lee atentamente este aviso; al usar la aplicación aceptas su contenido, que forma parte
@@ -49,6 +49,7 @@ se hace responsable de lesiones o daños derivados del uso de la información de
 
 ## 6. Datos de las métricas
 
-Las métricas de salud y actividad mostradas pueden proceder de tu introducción manual o
-de estimaciones de la aplicación y **no son mediciones de grado clínico**. No las uses
+Las métricas de salud y actividad mostradas pueden proceder de tu introducción manual,
+de estimaciones de la aplicación o de dispositivos y servicios conectados, como un
+reloj o Health Connect, y **no son mediciones de grado clínico**. No las uses
 como base para decisiones médicas.

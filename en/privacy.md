@@ -4,7 +4,7 @@ permalink: /en/privacy.html
 
 # CrossBit Privacy Policy
 
-**Last updated:** 2 September 2026
+**Last updated:** 10 November 2026
 
 This Privacy Policy explains how CrossBit ("the app", "we", "us") processes personal
 data when you use the CrossBit mobile application on Android or iOS.
@@ -33,8 +33,9 @@ Data leaves your device only when:
 2. you create an account or use CrossBit Pro, so that we can process the identity,
    account status, subscription and usage data needed to provide those features;
 3. you voluntarily report an AI response, which includes the content you choose to
-   report; or
-4. a system, browser or advertising provider processes the technical data needed for
+   report;
+4. you use CrossBit Watch and data is exchanged with the paired watch; or
+5. a system, browser or advertising provider processes the technical data needed for
    speech recognition or advertising when you activate those features and the build
    includes them.
 
@@ -104,8 +105,10 @@ See the privacy policies of [RevenueCat](https://www.revenuecat.com/privacy),
 ### 3.5. Data sent to the cloud AI coach
 
 When you use the cloud coach, your message and the necessary context—for example,
-recent workouts, meals or metrics relevant to your question—are sent to **Gemini 3.7
-Flash through Vertex AI (Google Cloud)** to generate a response. Images and other
+recent workouts, meals or metrics relevant to your question—are sent to **Gemini
+through Vertex AI (Google Cloud)** to generate a response. The proxy selects Gemini
+3.5 Flash-Lite for Free and for auxiliary features; the Pro coach uses Gemini 3.8
+Flash by default. Images and other
 files are sent only when you activate the relevant feature.
 
 - Before the first transmission, we request specific consent for cloud AI. Without a
@@ -115,7 +118,7 @@ files are sent only when you activate the relevant feature.
   accepting one does not authorize the others.
 - Our cloud proxy forwards the request and response in memory. It does not store the
   request body or response; its logs contain only technical metadata such as method,
-  route, status, duration and `uid` for security and diagnostics.
+  route, status and duration for security and diagnostics.
 - Google Cloud processes the content under the applicable Vertex AI terms. The service
   configuration may involve limited retention for caching or abuse monitoring; see
   Google Cloud's terms for those processes. CrossBit does not use coach content to
@@ -145,11 +148,22 @@ be revoked in your operating-system settings.
 ### 3.8. Health Connect (Android)
 
 On Android, you may connect CrossBit to **Health Connect** and authorize access to
-steps, sleep sessions, heart rate, resting heart rate and hydration. CrossBit uses this
-data to show activity, recovery and trend metrics in the app. It does not write data
-back to Health Connect or share it with other developers. The data remains on your
-device unless you activate a cloud-coach feature that needs that context; section 3.5
-then applies.
+steps, sleep and exercise sessions, heart rate, resting heart rate and hydration. You
+can find a session or choose a time range and review and import heart-rate samples
+into a workout. CrossBit uses this data to show activity, recovery and trend metrics
+in the app. It does not write data back to Health Connect or share it with other
+developers. The data may be sent to the paired watch as described in section 3.8.1 or
+to a cloud feature that needs that context as described in section 3.5.
+
+### 3.8.1. CrossBit Watch (Wear OS)
+
+If you use the companion app on a paired watch, the phone sends the watch a one-day
+summary of workouts, meals and health metrics, which is cached on the watch for offline
+display. Actions taken on the watch, such as completing a workout or meal, are sent to
+the phone. During a workout, the watch can record heart rate with sensor permission and
+send the session to the phone. Synchronization uses Google Play system services; it
+does not create an activity history on CrossBit servers. For managing watch copies and
+Health Connect data, see the [deletion policy](https://adr-arroyo.github.io/crossbit-legal/en/delete-account.html).
 
 ### 3.9. On-device AI models
 
@@ -174,9 +188,9 @@ under its policy.
 ## 4. Special categories of data
 
 Workout, nutrition and body-metric data may constitute health data, a special category
-under Article 9 GDPR. It is processed outside the device only when you activate and
-use a cloud feature that needs that context, with the explicit consent requested
-before transmission. You can prevent new transmissions by not using the cloud coach
+under Article 9 GDPR. It is processed outside your phone when you use CrossBit Watch
+or activate a cloud feature that needs that context, with explicit consent requested
+before cloud transmission. You can prevent new cloud transmissions by not using the cloud coach
 and using local mode.
 
 ## 5. Recipients and processors
@@ -206,7 +220,7 @@ regions.
 
 | Data | Retention |
 |---|---|
-| Local workouts, meals, metrics, chat and planning | Until you delete them or uninstall the app; exported copies remain where you save them |
+| Local workouts, meals, metrics, chat and planning | Until you delete them or uninstall the app; exported copies remain where you save them, and watch or Health Connect data is managed separately |
 | Technical account profile | Until account deletion is completed, subject to applicable obligations |
 | Usage counters and idempotency receipts | Up to 40 days, unless deleted earlier |
 | Technical purchase-webhook receipts | Up to 90 days, unless deleted earlier |

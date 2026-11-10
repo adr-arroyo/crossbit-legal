@@ -7,7 +7,7 @@ permalink: /delete-account.html
 Esta página está disponible en una **URL pública** para que puedas solicitar el borrado
 sin instalar la aplicación.
 
-**Última actualización:** 1 de septiembre de 2026
+**Última actualización:** 10 de noviembre de 2026
 
 En CrossBit puedes eliminar tus datos y tu cuenta en cualquier momento. Como la mayoría
 de tus datos (entrenamientos, comidas, métricas, chat) se guardan **únicamente en tu
@@ -28,6 +28,13 @@ Tienes dos opciones:
 
 > 💡 Antes de borrar, puedes guardar una copia con *Ajustes → Mis datos → Exportar mis
 > datos* (archivo JSON).
+
+Si utilizas CrossBit Watch, el reloj puede conservar una copia del último resumen
+recibido. Borrar los datos del teléfono no garantiza que esa copia se elimine: borra
+también los datos de CrossBit en los ajustes del reloj o desinstala allí la app.
+Health Connect conserva sus propios datos por separado; gestiona su eliminación y los
+permisos desde Health Connect. Otras aplicaciones o dispositivos que los hayan creado
+pueden conservar sus propias copias.
 
 ## 2. Eliminar tu cuenta y los datos del servidor
 

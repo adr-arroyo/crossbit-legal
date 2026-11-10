@@ -4,7 +4,7 @@ permalink: /en/medical-disclaimer.html
 
 # CrossBit Medical Disclaimer
 
-**Last updated:** 1 September 2026.
+**Last updated:** 10 November 2026.
 
 CrossBit is a tool for tracking physical activity, nutrition and wellbeing. This
 notice forms part of the [Terms and Conditions](/en/terms.html).
@@ -46,6 +46,7 @@ responsible for injuries or damage arising from use of information in the app.
 
 ## 6. Metrics
 
-Health and activity metrics shown in CrossBit may come from manual input or app
-estimates and **are not clinical-grade measurements**. Do not use them as the basis
+Health and activity metrics shown in CrossBit may come from manual input, app
+estimates or connected devices and services such as a watch or Health Connect, and
+**are not clinical-grade measurements**. Do not use them as the basis
 for medical decisions.

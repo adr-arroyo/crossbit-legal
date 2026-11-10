@@ -3,7 +3,7 @@
 Documentos legales finales de CrossBit para su publicación en Google Play, App Store y
 la web pública del proyecto.
 
-**Versión publicada:** 2 de septiembre de 2026
+**Versión publicada:** 10 de noviembre de 2026
 
 ## Documentos
 
@@ -47,10 +47,11 @@ se realizan en U5.
 
 - **Aplicación:** CrossBit
 - **Autenticación cloud:** Firebase Authentication con email y contraseña
-- **IA cloud:** Gemini 3.7 Flash vía el proxy autenticado de CrossBit y Vertex AI
+- **IA cloud:** Gemini 3.5 Flash-Lite para Gratis y funciones auxiliares; Gemini 3.8 Flash por defecto para el coach Pro, mediante el proxy autenticado y Vertex AI
 - **Suscripciones:** CrossBit Pro mediante RevenueCat y las tiendas correspondientes
 - **Publicidad:** banners contextuales para cuentas Gratis cuando el build de release la activa; consentimiento mediante Google UMP
 - **Datos de salud y actividad:** almacenamiento local en el dispositivo; no hay sincronización general con un servidor
+- **Wear OS y Health Connect:** intercambio con el reloj vinculado e importación local de datos de salud autorizados
 
 ## Estado de los documentos
 
