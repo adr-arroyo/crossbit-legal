@@ -149,5 +149,4 @@ resulten aplicables, incluida la información disponible en la Comisión Europea
 
 ## 13. Contacto
 
-Adrián Arroyo Pérez — crossbitapp@gmail.com — Condesa Mencia, 123, 5C, Burgos, 09006,
-España.
+Adrián Arroyo Pérez — crossbitapp@gmail.com — Condesa Mencia, 09006.

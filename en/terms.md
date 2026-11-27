@@ -139,5 +139,4 @@ European Commission.
 
 ## 13. Contact
 
-Adrián Arroyo Pérez — crossbitapp@gmail.com — Condesa Mencia, 123, 5C, Burgos, 09006,
-Spain.
+Adrián Arroyo Pérez — crossbitapp@gmail.com — Condesa Mencia, 09006.

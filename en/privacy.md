@@ -12,7 +12,7 @@ data when you use the CrossBit mobile application on Android or iOS.
 ## 1. Controller
 
 - **Controller:** Adrián Arroyo Pérez (individual)
-- **Address:** Condesa Mencia, 123, 5C, Burgos, 09006, Spain
+- **Address:** Condesa Mencia, 09006
 - **Privacy contact:** crossbitapp@gmail.com
 
 For questions about this policy or the processing of your data, contact us at
@@ -271,5 +271,4 @@ where changes are material, notify you in the app.
 
 ## 12. Contact
 
-Adrián Arroyo Pérez — crossbitapp@gmail.com — Condesa Mencia, 123, 5C, Burgos, 09006,
-Spain.
+Adrián Arroyo Pérez — crossbitapp@gmail.com — Condesa Mencia, 09006.

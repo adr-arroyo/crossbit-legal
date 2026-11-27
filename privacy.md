@@ -12,7 +12,7 @@ tus datos personales cuando usas la aplicación móvil CrossBit en Android e iOS
 ## 1. Responsable del tratamiento
 
 - **Responsable:** Adrián Arroyo Pérez (persona física)
-- **Domicilio:** Condesa Mencia, 123, 5C, Burgos, 09006, España
+- **Domicilio:** Condesa Mencia, 09006
 - **Contacto de privacidad:** crossbitapp@gmail.com
 
 Para cualquier duda sobre esta política o sobre el tratamiento de tus datos, escribe a
@@ -276,5 +276,4 @@ y, cuando los cambios sean materiales, te informaremos dentro de la aplicación.
 
 ## 12. Contacto
 
-Adrián Arroyo Pérez — crossbitapp@gmail.com — Condesa Mencia, 123, 5C, Burgos, 09006,
-España.
+Adrián Arroyo Pérez — crossbitapp@gmail.com — Condesa Mencia, 09006.
